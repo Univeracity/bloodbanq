@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/Univeracity/bloodbanq/discussions
+    about: Discuss a feature, ask how something works or share what you are building with Blood.
+  - name: Private security report
+    url: https://github.com/Univeracity/bloodbanq/security/advisories/new
+    about: Report a security or privacy problem directly to the maintainers.

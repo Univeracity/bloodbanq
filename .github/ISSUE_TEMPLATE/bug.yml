@@ -1,0 +1,32 @@
+name: Site bug
+description: Report a problem with the site, accessibility or the agent interface.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Omit private links, cookies, receipts and credentials. [Send security concerns privately](https://github.com/Univeracity/bloodbanq/security/advisories/new).
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce it?
+      description: List the steps from the homepage or the public API operation. Use a safe example.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the behavior or share a redacted error message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, device or agent
+      description: Include the display size, theme, motion setting or assistive technology if relevant.

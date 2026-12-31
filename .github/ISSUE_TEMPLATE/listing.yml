@@ -1,0 +1,25 @@
+name: Directory correction
+description: Suggest a missing Blood project or correct a listing with a public source.
+labels: ["directory"]
+body:
+  - type: markdown
+    attributes:
+      value: This is public feedback. To verify repository access, use the claim flow on bloodbanq. Keep receipts private.
+  - type: input
+    id: source
+    attributes:
+      label: Public repository or source URL
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should the listing say or link to?
+      description: Explain what the project does in Blood. If a detail is wrong, show where to verify the correction.
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Existing listing name or bag number, if available

@@ -1,0 +1,37 @@
+name: Search feedback
+description: Help improve which Blood projects and methods a search returns.
+labels: ["search"]
+body:
+  - type: markdown
+    attributes:
+      value: This report is public. Use a safe example and leave out private links, receipts and credentials.
+  - type: input
+    id: query
+    attributes:
+      label: What did you search for?
+      placeholder: resume playback
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where did you search?
+      options:
+        - Project directory
+        - Blood collection in Limitless Library
+        - Agent or API
+        - Unsure
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to do?
+      description: Describe a useful match. Include a public example if you know one.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you find instead?
+      description: If you saw a close match, include its project name, public link or bag number.
+    validations:
+      required: true
