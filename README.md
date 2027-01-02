@@ -4,10 +4,11 @@
 
 [Search bloodbanq](https://bloodbanq.com/) · [Report a problem](https://github.com/Univeracity/bloodbanq/issues/new/choose) · [Ask a question](https://github.com/Univeracity/bloodbanq/discussions)
 
-bloodbanq is live with **1,190 project listings** and **222 prepared methods from 185 repositories** as of 31 December 2026. [Univeracity](https://univeracity.com/) tracks feedback on bloodbanq in this repository.
+bloodbanq is live with **6,244 project listings across 6,235 repositories** and **222 prepared methods** as of 2 January 2027. [Univeracity](https://univeracity.com/) tracks feedback on bloodbanq in this repository.
 
 ## Try a search
 
+- `mirror Android screen` finds **Hydraulics** and **Veincast**. Follow each project’s source link to check its platform requirements.
 - `leading zeros lost in CSV` finds a method in **blood-table**. Its [test](https://github.com/juanbeniteza/blood-table/blob/e4fade9b8e29199d50f817f82719baf462edf242/src/blood_table_tests.blood#L147-L154) keeps `007` as text while treating `42` as an integer.
 - `average of averages is wrong` finds a method in **Barometer**. Its [test](https://github.com/DanielMellen-University/Barometer/blob/852c508b81cf78daeb3702e382a405502b05baab/src/history_summaries.blood#L350-L362) combines one reading of 100 on one day with three readings of 0 the next. Averaging the two daily means gives 50. Weighting by the number of readings gives 25.
 
